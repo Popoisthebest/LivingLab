@@ -1,0 +1,147 @@
+.banner-placeholder {
+  width: 100%;
+  height: 180px;
+  background: #cccccc;
+  color: #222;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.banner-image-only {
+  width: 100%;
+  height: 180px;
+  background: #cccccc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner-cover {
+  position: relative;
+  width: 100%;
+  height: 340px;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+}
+
+.banner-img-full {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.banner-overlay {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0.18) 0%,
+    rgba(0, 0, 0, 0.45) 100%
+  );
+  z-index: 2;
+}
+
+.banner-text {
+  position: absolute;
+  z-index: 3;
+  color: #fff;
+  text-align: left;
+  left: 32px;
+  bottom: 70px;
+}
+
+.banner-sub {
+  color: #fff;
+  font-family: Freesentation;
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+
+.banner-title {
+  font-family: "HSBomBaram 2.0";
+  font-size: 40px;
+  font-style: normal;
+  margin: 0;
+  line-height: normal;
+}
+.banner-title-main-1 {
+  color: #fff;
+}
+.banner-title-main-2 {
+  color: #ffd341;
+}
+
+.banner-desc {
+  color: #fff;
+  font-family: Freesentation;
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+
+.banner-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 125px;
+  height: 29px;
+  border-radius: 10px;
+  background: #ffd341;
+
+  color: #000;
+  font-family: Freesentation;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+.arrow {
+  font-size: 11px;
+  margin-left: 9px;
+}
+
+@media (max-width: 430px) {
+  .banner-cover {
+    height: 240px;
+  }
+  .banner-text {
+    left: 16px;
+    bottom: 38px;
+  }
+  .banner-title {
+    color: #ffd341;
+    font-family: "HSBomBaram 2.0";
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+  }
+  .banner-desc {
+    color: #fff;
+    font-family: Freesentation;
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+  }
+  .banner-btn {
+    color: #000;
+    font-family: Freesentation;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+  }
+}

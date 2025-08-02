@@ -1,0 +1,143 @@
+.dream-popup-bg {
+  position: relative;
+  min-height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+.dream-popup-bg-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  z-index: 0;
+}
+
+.dream-popup-bg-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+.back-btn {
+  position: absolute;
+  top: 16px;
+  left: 7px;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 2.2rem;
+  font-weight: 400;
+  z-index: 2;
+  cursor: pointer;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+  margin-bottom: 12px;
+}
+
+.dream-popup-content {
+  color: #fff;
+  font-family: Freesentation;
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 300;
+  line-height: normal;
+}
+
+.dream-popup-title-desc {
+  margin-top: 32px;
+  margin-bottom: 12px;
+
+  color: #fff;
+  font-family: "HSBomBaram 2.0";
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.dream-popup-desc {
+  color: #fff;
+  font-family: "HSBomBaram 2.0";
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  margin-bottom: 8px;
+}
+
+.dream-popup-title {
+  color: #fff;
+  font-family: "HSBomBaram 2.0";
+  font-size: 40px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.dream-popup-detail {
+  color: #fff;
+  font-family: Freesentation;
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  margin-bottom: 32px;
+}
+
+.dream-popup-image-section {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 36px;
+}
+
+.dream-popup-image {
+  width: 100%;
+  max-width: 520px;
+  border-radius: 36px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.18);
+  object-fit: cover;
+}
+
+.dream-popup-qr-btn {
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto;
+  background: #ffe16a;
+  color: #222;
+  font-size: 1.3rem;
+  font-weight: 500;
+  border: none;
+  border-radius: 24px;
+  padding: 22px 0;
+  margin-top: 12px;
+  cursor: pointer;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  transition: background 0.2s;
+}
+
+.dream-popup-qr-btn:active {
+  background: #ffd600;
+}
+
+@media (max-width: 600px) {
+  .dream-popup-content {
+    padding: 32px 8px 0 8px;
+  }
+  .dream-popup-title {
+    font-size: 2rem;
+  }
+  .dream-popup-image {
+    border-radius: 18px;
+  }
+  .dream-popup-qr-btn {
+    font-size: 1rem;
+    border-radius: 14px;
+    padding: 14px 0;
+  }
+}
